@@ -2,6 +2,9 @@
 
 Find which image regions influence a Vision-Language Model claim through black-box occlusion testing.
 
+[![PyPI](https://img.shields.io/pypi/v/vlm-occlusion.svg)](https://pypi.org/project/vlm-occlusion/)
+[![License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](https://github.com/edujbarrios/vlm-occlusion/blob/main/LICENSE)
+
 ## Installation
 
 ```bash
