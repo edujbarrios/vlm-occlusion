@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.test-tmp*/
+.venv/
+build/
+dist/
+examples/*.png
+examples/output/*
+!examples/output/.gitkeep
