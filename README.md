@@ -40,7 +40,7 @@ The mock predictor measures visible red evidence; no model, API key, or network 
 
 | Input image | Most influential cell occluded | Importance heatmap |
 |---|---|---|
-| ![A detailed robotics workbench with a red lamp in the upper-left](docs/images/robotics_workbench_input.png) | ![The same workbench with the strongest lamp region occluded in black](docs/images/robotics_workbench_occluded.png) | ![Occlusion importance heatmap highlighting the strongest lamp region](docs/images/robotics_workbench_heatmap.png) |
+| ![A detailed robotics workbench with a red lamp in the upper-left](https://raw.githubusercontent.com/edujbarrios/vlm-occlusion/main/docs/images/robotics_workbench_input.png) | ![The same workbench with the strongest lamp region occluded in black](https://raw.githubusercontent.com/edujbarrios/vlm-occlusion/main/docs/images/robotics_workbench_occluded.png) | ![Occlusion importance heatmap highlighting the strongest lamp region](https://raw.githubusercontent.com/edujbarrios/vlm-occlusion/main/docs/images/robotics_workbench_heatmap.png) |
 
 The scene is an original generated illustration created for this repository. The occluded image and heatmap are produced locally by the example.
 
